@@ -1,0 +1,16 @@
+{
+  "version": "0.1.1",
+  "name": "Lumi Send-Button",
+  "identifier": "lumi_sendbutton",
+  "author": "Thanatos",
+  "github": "https://github.com/smeikle82/lumi-sendbutton",
+  "homepage": "https://github.com/smeikle82/lumi-sendbutton",
+  "description": "Send a text-only user message without AI generation using an inline composer button or the Extras menu.",
+  "permissions": [
+    "chat_mutation",
+    "chats",
+    "personas"
+  ],
+  "entry_backend": "dist/backend.js",
+  "entry_frontend": "dist/frontend.js"
+}
